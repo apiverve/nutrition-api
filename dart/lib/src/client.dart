@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/nutrition?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [food] (required) - Name of the food to look up (e.g. banana, chicken breast, olive oil) [minLength: 1, maxLength: 100]
+/// * [food] (required) - Name of the food to look up (e.g. banana, chicken breast, olive oil). A leading quantity such as 1 cup rice, 2 eggs or 100g chicken breast is accepted and reported in parsedQuantity [minLength: 1, maxLength: 100]
 /// * [grams] - Serving weight in grams to scale the nutrition panel to. Defaults to a per-100-gram basis. [min: 1, max: 10000]
 class NutritionClient {
   final String apiKey;
