@@ -32,7 +32,10 @@ paths:
           schema:
             type: string
           required: true
-          description: Name of the food to look up (e.g. banana, chicken breast, olive oil)
+          description: >-
+            Name of the food to look up (e.g. banana, chicken breast, olive
+            oil). A leading quantity such as 1 cup rice, 2 eggs or 100g chicken
+            breast is accepted and reported in parsedQuantity
           example: banana
         - name: grams
           in: query
