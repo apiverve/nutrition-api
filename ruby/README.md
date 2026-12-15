@@ -92,6 +92,26 @@ client = APIVerve::Nutrition::Client.new(
       {
         "label": "1 large (8\" to 8-7/8\" long)",
         "grams": 136
+      },
+      {
+        "label": "1 cup, sliced",
+        "grams": 150
+      },
+      {
+        "label": "1 small (6\" to 6-7/8\" long)",
+        "grams": 101
+      },
+      {
+        "label": "1 extra small (less than 6\" long)",
+        "grams": 81
+      },
+      {
+        "label": "1 medium (7\" to 7-7/8\" long)",
+        "grams": 118
+      },
+      {
+        "label": "1 cup, mashed",
+        "grams": 225
       }
     ],
     "nutrition": {
@@ -171,7 +191,8 @@ client = APIVerve::Nutrition::Client.new(
       "lowSaturatedFat": true,
       "lowCholesterol": true,
       "lowCalorie": false
-    }
+    },
+    "parsedQuantity": null
   }
 }
 ```
