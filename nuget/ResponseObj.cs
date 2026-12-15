@@ -61,6 +61,9 @@ namespace APIVerve.API.Nutrition
 
         [JsonProperty("dietaryFlags")]
         public DietaryFlags DietaryFlags { get; set; }
+
+        [JsonProperty("parsedQuantity")]
+        public object ParsedQuantity { get; set; }
     }
 
     public partial class Analytics
