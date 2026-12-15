@@ -66,6 +66,7 @@ class NutritionData {
   NutritionDataAnalytics? analytics;
   NutritionDataDailyvalues? dailyValues;
   NutritionDataDietaryflags? dietaryFlags;
+  dynamic parsedQuantity;
 
   NutritionData({
     this.food,
@@ -78,6 +79,7 @@ class NutritionData {
     this.analytics,
     this.dailyValues,
     this.dietaryFlags,
+    this.parsedQuantity,
   });
 
   factory NutritionData.fromJson(Map<String, dynamic> json) => NutritionData(
@@ -91,6 +93,7 @@ class NutritionData {
       analytics: json['analytics'] != null ? NutritionDataAnalytics.fromJson(json['analytics']) : null,
       dailyValues: json['dailyValues'] != null ? NutritionDataDailyvalues.fromJson(json['dailyValues']) : null,
       dietaryFlags: json['dietaryFlags'] != null ? NutritionDataDietaryflags.fromJson(json['dietaryFlags']) : null,
+      parsedQuantity: json['parsedQuantity'],
     );
 }
 
