@@ -35,6 +35,7 @@ declare module '@apiverve/nutrition' {
       analytics:      Analytics;
       dailyValues:    { [key: string]: number | null };
       dietaryFlags:   DietaryFlags;
+      parsedQuantity: null;
   }
   
   interface Analytics {
